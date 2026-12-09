@@ -1,0 +1,1 @@
+CURL_GNUTLS_3 { global: curl_easy_cleanup; curl_easy_setopt; curl_easy_perform; curl_easy_getinfo; curl_easy_init; curl_global_init; curl_global_cleanup; local: *; };
